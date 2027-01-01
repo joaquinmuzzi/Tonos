@@ -4,7 +4,7 @@
 # Analyses are kept in the /data volume (see docker-compose.yml).
 
 # python:3.12-slim (Debian 13); Dependabot keeps the digest up to date
-FROM python:3.12-slim@sha256:a6e34c598f2467ed0e9a8d349809fcd8b5c603269512df273a0bb1784edc11b1 AS base
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS base
 
 # The OpenMP runtime: on arm64, torchaudio loads it from the system (the amd64 build brings its own)
 RUN apt-get update \
